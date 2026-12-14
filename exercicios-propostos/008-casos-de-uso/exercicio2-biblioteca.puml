@@ -1,0 +1,56 @@
+@startuml exercicio2-biblioteca
+' Resolução de referência escrita pelo Claude (não é do aluno).
+' Aula 008, exercício 2: sistema de gerência de biblioteca.
+left to right direction
+skinparam shadowing false
+skinparam usecase {
+  BackgroundColor White
+  BorderColor #333333
+}
+skinparam packageStyle rectangle
+skinparam ranksep 60
+skinparam nodesep 25
+
+actor "Usuário" as Usuario
+actor Aluno
+actor Professor
+actor "Funcionário" as Func
+actor Atendente
+Usuario <|-- Aluno
+Usuario <|-- Professor
+Usuario <|-- Func
+Func <|-- Atendente
+
+rectangle "Sistema de Gerência de Biblioteca" {
+  usecase "Reservar Publicação" as R
+  usecase "Cancelar Reserva" as C
+  usecase "Emprestar Publicação" as E
+  usecase "Devolver Publicação" as D
+  usecase "Pagar Multa" as M
+  usecase "Calcular Multa" as CM
+  usecase "Cadastrar Usuário" as CU
+  usecase "Verificar Cadastro" as V
+
+  R .> V : <<include>>
+  C .> V : <<include>>
+  E .> V : <<include>>
+  D .> V : <<include>>
+  C .> E : <<extend>>
+  M .> D : <<extend>>
+  M .> CM : <<include>>
+}
+
+Usuario --> R
+Usuario --> C
+Usuario --> E
+Usuario --> D
+Atendente --> CU
+Atendente --> E
+Atendente --> D
+Atendente --> M
+
+legend left
+  Cancelar Reserva (extend de Emprestar Publicação): se havia reserva, ela é cancelada no momento do empréstimo.
+  Pagar Multa (extend de Devolver Publicação): só ocorre se a devolução for em atraso; a multa depende dos dias de atraso.
+endlegend
+@enduml

@@ -26,7 +26,7 @@ Os pontos de atenção que encontrei ao ler o material estão em [`errata-slides
 |---|---|---|---|
 | 001 | 38 a 40 | Escrever um script (shell ou PowerShell) que desenhe a arquitetura inicial dos componentes de uma casa. | Os slides mostram um exemplo de cada. Há uma resolução de referência (do Claude) em [`../exercicios-propostos/001-script-casa/`](../exercicios-propostos/001-script-casa/). |
 | 002 | 32 a 39 | Quatro questões de concurso (CESPE e VUNESP). | O gabarito está no segundo slide de cada par, com a alternativa correta em negrito: questão 1 **Certo**, questão 2 **a**, questão 3 **Certo**, questão 4 **b**. |
-| 008 | 37 a 39 | Exercício 1 (diagrama de casos de uso da videolocadora com cliente VIP e formas de pagamento) e exercício 2 (diagrama de casos de uso de um sistema de biblioteca). | Sem solução nos slides e sem resolução neste repositório. |
+| 008 | 37 a 39 | Exercício 1 (diagrama de casos de uso da videolocadora com cliente VIP e formas de pagamento) e exercício 2 (diagrama de casos de uso de um sistema de biblioteca). | Sem solução nos slides. Há uma resolução de referência (do Claude) em [`../exercicios-propostos/008-casos-de-uso/`](../exercicios-propostos/008-casos-de-uso/). |
 
 ## Como as aulas se ligam aos trabalhos
 

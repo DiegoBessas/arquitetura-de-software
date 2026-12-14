@@ -1,0 +1,52 @@
+@startuml exercicio1-videolocadora
+' Resolução de referência escrita pelo Claude (não é do aluno).
+' Aula 008, exercício 1: recorte do diagrama da videolocadora (slide 36)
+' atualizado com cliente VIP, limite de fitas e formas de pagamento.
+left to right direction
+skinparam shadowing false
+skinparam usecase {
+  BackgroundColor White
+  BorderColor #333333
+}
+skinparam packageStyle rectangle
+skinparam ranksep 60
+skinparam nodesep 25
+
+actor Cliente
+actor "Cliente VIP" as VIP
+actor Atendente
+Cliente <|-- VIP
+
+rectangle "Sistema da Videolocadora" {
+  usecase "Alugar Fita" as UC1
+  usecase "Devolver Fita" as UC2
+  usecase "Verificar Limite de Fitas" as UC3
+  usecase "Comprar Cheque-Vídeo" as UC4
+  usecase "Efetuar Pagamento" as UC5
+  usecase "Pagar em Dinheiro" as UC6
+  usecase "Pagar com Cartão de Crédito" as UC7
+  usecase "Pagar com Cheque-Vídeo" as UC8
+  usecase "Aplicar Desconto Especial" as UC9
+
+  UC1 .> UC3 : <<include>>
+  UC1 .> UC5 : <<include>>
+  UC2 .> UC5 : <<include>>
+  UC6 --|> UC5
+  UC7 --|> UC5
+  UC8 --|> UC5
+  UC8 .> UC9 : <<include>>
+}
+
+Cliente --> UC1
+Cliente --> UC2
+Cliente --> UC4
+Atendente --> UC1
+Atendente --> UC2
+Atendente --> UC4
+
+legend left
+  Verificar Limite de Fitas: cliente VIP sem limite; demais clientes, no máximo 3 fitas.
+  Efetuar Pagamento: ocorre na locação OU na devolução, à escolha do cliente.
+  Pagar com Cheque-Vídeo: usa um cheque-vídeo comprado antecipadamente (Comprar Cheque-Vídeo).
+endlegend
+@enduml
