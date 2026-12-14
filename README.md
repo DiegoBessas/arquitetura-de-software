@@ -25,7 +25,8 @@ arquitetura-de-software/
 │   ├── errata-slides.md
 │   └── 001-... a 011-...pdf
 ├── exercicios-propostos/        # exercícios que os próprios slides propõem (resolução de referência)
-│   └── 001-script-casa/
+│   ├── 001-script-casa/
+│   └── 008-casos-de-uso/
 └── trabalhos/                   # atividades, cada uma com material, resolução e referência
     ├── README.md
     ├── 00-trabalho-interdisciplinar/
