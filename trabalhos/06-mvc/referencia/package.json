@@ -1,0 +1,12 @@
+{
+  "name": "mvc-referencia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Teste do exercicio MVC (resolucao de referencia)",
+  "scripts": {
+    "test": "node --test test/mvc.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  }
+}

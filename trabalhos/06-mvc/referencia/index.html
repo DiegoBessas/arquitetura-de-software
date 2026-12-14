@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPA Exemplo - Cadastro de Participantes</title>
+</head>
+<body>
+    <h1>Cadastro de Participantes</h1>
+
+    <!-- Formulário para adicionar uma nova pessoa -->
+    <form id="personForm">
+        <label for="name">Nome:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="age">Idade:</label>
+        <input type="number" id="age" name="age" required>
+        <button type="submit">Adicionar Pessoa</button>
+    </form>
+
+    <h2>Pessoas Registradas</h2>
+    <ul id="personList"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
